@@ -1,0 +1,19 @@
+[
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440000",
+    "title": "Summarize Research Paper",
+    "tags": [
+      "academic",
+      "summarize"
+    ],
+    "content": "Summarize the following text in 3 bullet points..."
+  },
+  {
+    "id": "fbb60d99-4004-4ee0-af48-3bd9475dd350",
+    "title": "Write a Creative Email",
+    "tags": [
+      "email", "creative"
+    ],
+    "content": "Write a creative email to a colleague..."
+  }
+]
